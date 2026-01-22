@@ -1,9 +1,4 @@
-Awesome project 👌
-Below is a **clean, professional `README.md`** you can directly use for your **Cloud Storage / Google-Drive-like project**.
 
-You can **copy–paste this as `README.md`** in the root of your GitHub repository.
-
----
 
 # ☁️ Cloud Storage Project (Google Drive Clone)
 
